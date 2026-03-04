@@ -1,0 +1,3 @@
+/usr/bin/containerd-shim-runc-v2
+/usr/bin/nmap
+/usr/bin/brltty
